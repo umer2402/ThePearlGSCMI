@@ -1,0 +1,4 @@
+.phpserver.log
+.phpserver.err.log
+.phpserver.pid
+Thumbs.db
